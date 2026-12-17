@@ -119,13 +119,20 @@ AI Software Engineer passionate about building intelligent applications, scalabl
 ## 🚀 PROJECTS
 
 ### Enterprise AI Platform
-`Production RAG · Agent Orchestration`
+`Reference RAG Architecture · Evaluation`
 
-A production-style AI platform: enterprise RAG with hybrid search and cross-encoder
-reranking, validated text-to-SQL, GraphRAG over Neo4j, and a LangGraph agent that
-routes each query to the minimal tool set. Includes a 42-query evaluation gold set,
-claim-level faithfulness scoring, and CI regression gating on retrieval metrics,
-plus 143 tests and a full Docker Compose stack with Prometheus/Grafana observability.
+A reference architecture and portfolio project for enterprise RAG: FastAPI +
+LangGraph orchestration, Qdrant hybrid retrieval with BGE embeddings and
+cross-encoder reranking, GraphRAG/SQL/MCP tools, PostgreSQL, and a Next.js UI
+for chat, documents, evaluation, and admin. The differentiator is evaluation
+discipline: a 57-question benchmark with gold-quote chunk retrieval metrics,
+context-aligned citation/grounding scoring, abstention and tool-choice metrics,
+and a config-fingerprinted baseline gate.
+
+363 non-live tests (307 unit + 56 integration/e2e) plus 5 opt-in live tests;
+CI runs the non-live suite and a recorded-baseline replay, with live evaluation
+as a manual step. Reference architecture, not production-hardened — see the
+[limitations](https://github.com/sainandan2005/enterprise-ai-platform/blob/main/docs/limitations.md).
 
 ![Python](https://img.shields.io/badge/Python-0A0E14?style=flat-square&logo=python&logoColor=CC0000)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0A0E14?style=flat-square&logo=fastapi&logoColor=CC0000)
